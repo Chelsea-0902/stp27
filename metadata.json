@@ -1,0 +1,8 @@
+{
+  "name": "Remix 時報新聞史挑戰賽",
+  "description": "以歷史新聞向量檢索、原文實證出題、編輯審題與防刷分計時為核心的新聞歷史知識挑戰 Web 雛型。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
